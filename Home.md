@@ -32,7 +32,10 @@
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/cc6c67ad-c932-4676-bff9-3ed8330653a0)
 
-### 연습
+### [연습](https://github.com/HBKVN/Presentation_Helper/wiki/%EA%B8%B0%EB%8A%A5#%EC%97%B0%EC%8A%B5) 
+
+
+
 PPT를 업로드(옵)하고 발표 영상을 촬영한다.
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/41c7f3cf-d90c-46eb-acb4-303d31a3cb92)
