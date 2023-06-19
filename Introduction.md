@@ -1,9 +1,27 @@
 # 발표 분석 및 연습 서비스
 
 ## 시스템 구조
-  프런트 - 안드로이드 스튜디오, 피그마 <br/><br/>
-  백엔드
-    서버&DB - Firebase
+### 프론트엔드
+
+* 안드로이드 스튜디오
+
+<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/372be656-4eca-46b6-ab55-41750b63b66d" width="400" height="400"/>
+
+* 피그마
+
+<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/36ca9761-86cb-4462-946d-aeb124b681fc" width="400" height="400"/>
+
+### 백엔드
+
+* 파이어베이스
+
+<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/666a4dbc-25f3-4d6d-9997-4800c4912c41" width="400" height="400"/>
+
+* 플라스크
+
+<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/92af5590-cf6f-4b46-932a-262efcf467e3" width="400" height="400"/>
+
+
 
 ## 기능
   메인페이지 - 사용자의 최근 발표 분석 자료, 유명 발표 연습 영상 제공<br/><br/>
