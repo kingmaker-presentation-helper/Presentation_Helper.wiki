@@ -35,3 +35,10 @@
     * 발표 키워드 추출
 
 ## 멤버&일정
+
+- 김세중 
+https://github.com/ksj7385
+- 이지해
+https://github.com/easyssun
+- 송윤수
+https://github.com/HBKVN
