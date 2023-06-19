@@ -28,7 +28,7 @@
 
 ## 기능
 ### 메인페이지
-사용자의 최근 발표 분석 자료, 유명 발표 연습 영상 제공
+사용자의 최근 발표 분석 자료, 유명 발표 영상 제공
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/cc6c67ad-c932-4676-bff9-3ed8330653a0)
 
@@ -36,7 +36,7 @@
 
 
 
-PPT를 업로드(옵)하고 발표 영상을 촬영한다.
+PPT를 업로드(선택 사항)하고 발표 영상을 촬영한다.
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/41c7f3cf-d90c-46eb-acb4-303d31a3cb92)
 
