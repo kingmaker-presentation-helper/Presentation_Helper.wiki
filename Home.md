@@ -5,21 +5,21 @@
 
 * 안드로이드 스튜디오
 
-<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/372be656-4eca-46b6-ab55-41750b63b66d" width="400" height="400"/>
+<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/372be656-4eca-46b6-ab55-41750b63b66d" width="200" height="200"/>
 
 * 피그마
 
-<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/36ca9761-86cb-4462-946d-aeb124b681fc" width="400" height="400"/>
+<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/36ca9761-86cb-4462-946d-aeb124b681fc" width="200" height="200"/>
 
 ### 백엔드
 
 * 파이어베이스
 
-<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/666a4dbc-25f3-4d6d-9997-4800c4912c41" width="400" height="400"/>
+<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/666a4dbc-25f3-4d6d-9997-4800c4912c41" width="200" height="200"/>
 
 * 플라스크
 
-<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/92af5590-cf6f-4b46-932a-262efcf467e3" width="400" height="400"/>
+<img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/92af5590-cf6f-4b46-932a-262efcf467e3" width="200" height="200"/>
 
 ### 시스템 아키텍처
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/c730afaf-6e6a-4cdf-80fd-6094360257aa)
