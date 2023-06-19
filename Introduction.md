@@ -21,6 +21,9 @@
 
 <img src="https://github.com/HBKVN/Presentation_Helper/assets/117991880/92af5590-cf6f-4b46-932a-262efcf467e3" width="400" height="400"/>
 
+### 시스템 아키텍처
+![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/c730afaf-6e6a-4cdf-80fd-6094360257aa)
+
 
 
 ## 기능
