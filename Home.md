@@ -41,15 +41,15 @@ PPT를 업로드(옵)하고 발표 영상을 촬영한다.
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/41c7f3cf-d90c-46eb-acb4-303d31a3cb92)
 
 
-### 질문 생성
+### [질문 생성](https://github.com/HBKVN/Presentation_Helper/wiki/%EA%B8%B0%EB%8A%A5#%EC%A7%88%EB%AC%B8-%EC%83%9D%EC%84%B1)
 생성형 AI로 발표와 관련된 질문 생성
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/7b67a951-c08c-4f53-b989-faf6e15eb0fb)
 
-### 필러워드 검출
-### 목소리 빠르기 분석
-### 사용자의 제스쳐 보여주기
-### 발표 키워드 추출
+### [필러워드 검출](https://github.com/HBKVN/Presentation_Helper/wiki/%EA%B8%B0%EB%8A%A5#%ED%95%84%EB%9F%AC%EC%9B%8C%EB%93%9C-%EA%B2%80%EC%B6%9C)
+### [목소리 빠르기 분석](https://github.com/HBKVN/Presentation_Helper/wiki/%EA%B8%B0%EB%8A%A5#%EB%AA%A9%EC%86%8C%EB%A6%AC-%EB%B9%A0%EB%A5%B4%EA%B8%B0-%EB%B6%84%EC%84%9D)
+### [사용자의 제스쳐 보여주기](https://github.com/HBKVN/Presentation_Helper/wiki/%EA%B8%B0%EB%8A%A5#%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%EC%A0%9C%EC%8A%A4%EC%B3%90-%EB%B3%B4%EC%97%AC%EC%A3%BC%EA%B8%B0)
+### [발표 키워드 추출](https://github.com/HBKVN/Presentation_Helper/wiki/%EA%B8%B0%EB%8A%A5#%EB%B0%9C%ED%91%9C-%ED%82%A4%EC%9B%8C%EB%93%9C-%EC%B6%94%EC%B6%9C)
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/47e2b3d5-171d-42e4-bb75-5d3cef99e4e9)
 
