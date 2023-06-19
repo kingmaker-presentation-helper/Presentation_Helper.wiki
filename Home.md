@@ -27,28 +27,27 @@
 
 
 ## 기능
-* 메인페이지 - 사용자의 최근 발표 분석 자료, 유명 발표 연습 영상 제공
+### 메인페이지 - 사용자의 최근 발표 분석 자료, 유명 발표 연습 영상 제공
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/cc6c67ad-c932-4676-bff9-3ed8330653a0)
 
-* 연습 - PPT를 업로드(옵)하고 발표 영상을 촬영한다.
+### 연습 - PPT를 업로드(옵)하고 발표 영상을 촬영한다.
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/41c7f3cf-d90c-46eb-acb4-303d31a3cb92)
 
 
-* 질문 생성 - 생성형 AI로 발표와 관련된 질문 생성
+### 질문 생성 - 생성형 AI로 발표와 관련된 질문 생성
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/7b67a951-c08c-4f53-b989-faf6e15eb0fb)
 
-* 발표 분석
+### 발표 분석
 
 ![image](https://github.com/HBKVN/Presentation_Helper/assets/117991880/47e2b3d5-171d-42e4-bb75-5d3cef99e4e9)
 
-* * 필러워드 검출
-* * 목소리 빠르기 분석
-* * 발음 평가
-* * 사용자의 제스쳐 보여주기
-* * 발표 키워드 추출
+### 필러워드 검출
+### 목소리 빠르기 분석
+### 사용자의 제스쳐 보여주기
+### 발표 키워드 추출
 
 
 ## 멤버&일정
